@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+    <title>Inputs</title>
+</head>
+<body>
+    <!-- 텍스트 입력 -->
+    사용자 : <input type="text" value="여기에 아이디 입력"><br>
+    계정 : <input type="text" placeholder="여기에 아이디 입력"><br>
+    암호 : <input type="password"><br>
+    <hr>
+    
+    <!-- radio 버튼 -->
+    <h3>저녁 메뉴를 고르시오.</h3>
+    스파게티<input type="radio" name="dinner"><br>
+    빠에야<input type="radio" name="dinner"><br>
+    짜파구리<input type="radio" name="dinner"><br>
+    <hr>
+
+    <!-- checkbox -->
+    <h3>관심은 없으나 당신의 취미는 무엇인가요?</h3>
+    독서<input type="checkbox">
+    요리<input type="checkbox">
+    수영<input type="checkbox">
+    <hr>
+
+    <!-- file, color -->
+    <input type="file">
+    <input type="color">
+    <hr>
+
+    <!-- number -->
+    <h3>한 번 짝수 입력을 해보세요</h3>
+    <input type="number" value="1" min="1" max="100" step="2">
+    <hr>
+
+    <!-- button -->
+    <input type="text" name="tech"><br>
+    <input type="button" value="기술유출"><br>
+    <input type="submit" value="기술유출"><br>
+    <button>기술유출</button>
+    <hr>
+
+    <!-- select box -->
+    <h3>저녁 디저트 뭐 먹을래?</h3>
+    <select>
+        <option>사과</option>
+        <option>딸기</option>
+        <option selected>멜론</option>
+    </select>
+    <br>
+
+    <!-- textarea -->
+    <h3>나에게 하고 싶은 말을 자유롭게 적어봐</h3>
+    <textarea cols="100" rows="10"></textarea>
+    <hr>
+
+    <!-- progress bar -->
+    <h3>내 영화 손익분기점 달성율</h3>
+    <fieldset>
+        <legend>나는 레전드다</legend>
+        <progress value="50" max="100"></progress><br>
+        <progress value="50" max="100" style="width: 100%;"></progress><br>
+        <input type="range" value="1" min="0" max="5">
+    </fieldset>
+</body>
+</html>
